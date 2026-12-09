@@ -1,0 +1,42 @@
+0000000000000000000000000000000000000000 c9edfcd01c59c390c102cf1caa05c645f3bf612c Venant Tuyisingize <vepucela22@gmail.com> 1774123189 +0200	commit (initial): initial commit
+c9edfcd01c59c390c102cf1caa05c645f3bf612c c9edfcd01c59c390c102cf1caa05c645f3bf612c Venant Tuyisingize <vepucela22@gmail.com> 1774123223 +0200	Branch: renamed refs/heads/main to refs/heads/main
+c9edfcd01c59c390c102cf1caa05c645f3bf612c 9b0d272e088e5c53bd3f2a90c0d18dd0b0b64360 Venant Tuyisingize <vepucela22@gmail.com> 1774124381 +0200	pull origin main --allow-unrelated-histories: Merge made by the 'ort' strategy.
+9b0d272e088e5c53bd3f2a90c0d18dd0b0b64360 4baba1f643f468f6ab37f18e9af1c50e94453548 Venant Tuyisingize <vepucela22@gmail.com> 1774175665 +0200	commit: replace old index.html with new firebase configuration
+4baba1f643f468f6ab37f18e9af1c50e94453548 7f349baf73516cc9638fd9d21f3beb7979a84d06 Venant Tuyisingize <vepucela22@gmail.com> 1774182537 +0200	commit: Replace index.html with corrected version
+7f349baf73516cc9638fd9d21f3beb7979a84d06 9b42bf8600fa6d1ecae21dee21828ffdbf77b112 Venant Tuyisingize <vepucela22@gmail.com> 1774808965 +0200	commit: Update project
+9b42bf8600fa6d1ecae21dee21828ffdbf77b112 9b42bf8600fa6d1ecae21dee21828ffdbf77b112 Venant Tuyisingize <vepucela22@gmail.com> 1775662532 +0200	Branch: renamed refs/heads/main to refs/heads/main
+9b42bf8600fa6d1ecae21dee21828ffdbf77b112 f80accea1274b3c9b6db6ff741a2a383473cef80 Venant Tuyisingize <vepucela22@gmail.com> 1775724524 +0200	commit: Add deployment section to README
+f80accea1274b3c9b6db6ff741a2a383473cef80 7377dd834457d9d4289642a32bf15f97903210e3 Venant Tuyisingize <vepucela22@gmail.com> 1775724877 +0200	pull origin main --rebase (finish): refs/heads/main onto 0f2cbff00b85dd24a05ef3c72d8df5a748e513aa
+7377dd834457d9d4289642a32bf15f97903210e3 67dc6e9f544c94562deeda1cfb3cc89ae4775e02 Venant Tuyisingize <vepucela22@gmail.com> 1775729057 +0200	pull origin main --rebase: Fast-forward
+67dc6e9f544c94562deeda1cfb3cc89ae4775e02 ba211455768897360b715bbf6f9310f926f15a71 Venant Tuyisingize <vepucela22@gmail.com> 1775737265 +0200	commit: Add proper .gitignore rules
+ba211455768897360b715bbf6f9310f926f15a71 ec50f2f84830208d9dd36b152c2b7720ae8b4df5 Venant Tuyisingize <vepucela22@gmail.com> 1775747940 +0200	pull origin main: Fast-forward
+ec50f2f84830208d9dd36b152c2b7720ae8b4df5 3883daa1d044de6bb2c6f9db9efcf87a1528462a Venant Tuyisingize <vepucela22@gmail.com> 1775748773 +0200	pull origin main: Fast-forward
+3883daa1d044de6bb2c6f9db9efcf87a1528462a 303c0d4cd7a6fba2bd23e43024a3023968963cce Venant Tuyisingize <vepucela22@gmail.com> 1775748877 +0200	commit: Remove CNAME to reset GitHub Pages domain
+303c0d4cd7a6fba2bd23e43024a3023968963cce d91e0a060bef37667c2f97f0815984221a008ee2 Venant Tuyisingize <vepucela22@gmail.com> 1775751955 +0200	commit: Trigger rebuild to clear old domain
+d91e0a060bef37667c2f97f0815984221a008ee2 ad2cb8f091ffc09abbce7a8138bfbf33118a9a06 Venant Tuyisingize <vepucela22@gmail.com> 1775756236 +0200	commit: Add CNAME for custom domain
+ad2cb8f091ffc09abbce7a8138bfbf33118a9a06 b9199dad991e342241f782b3e1160cc421efc429 Venant <vepucela22@gmail.com> 1782669284 +0200	commit (merge): Resolved conflict in CNAME and updated project
+b9199dad991e342241f782b3e1160cc421efc429 002437461d63ba80ca30f0c38e56a5016c889c28 Venant <vepucela22@gmail.com> 1782673297 +0200	commit (merge): Resolved merge conflict in CNAME
+002437461d63ba80ca30f0c38e56a5016c889c28 3babc13c95d72ff30af430fce48dac72bb58619d Venant <vepucela22@gmail.com> 1782673896 +0200	commit: Add portal page and notes
+3babc13c95d72ff30af430fce48dac72bb58619d c97f62f342b59eddc0089260fb72b7430d0e2667 Venant <vepucela22@gmail.com> 1782674627 +0200	commit: Remove index.html from repository
+c97f62f342b59eddc0089260fb72b7430d0e2667 97dab6b00632bed27784027938045e86c7591985 Venant <vepucela22@gmail.com> 1782678248 +0200	commit: Delete index.html to keep only Lasalle eLearning Portal.html
+97dab6b00632bed27784027938045e86c7591985 e16e6a904628937646c3ddb79518ef4e816143db Venant <vepucela22@gmail.com> 1782678604 +0200	commit: Rename Lasalle eLearning Portal.html to index.html
+e16e6a904628937646c3ddb79518ef4e816143db 7d434ac29959570eeee3d18989ab0a670e95449b Venant <vepucela22@gmail.com> 1782679712 +0200	commit (merge): Merge branch 'main' of https://github.com/Pucela88/TTC-eLearning-Monitor
+7d434ac29959570eeee3d18989ab0a670e95449b 184075b94211f613543b7471c08c2936a55c1807 Venant <vepucela22@gmail.com> 1793942521 +0200	commit: Updated website files
+184075b94211f613543b7471c08c2936a55c1807 5b19aa55c10433dbd2262eb614f225b05cce12b9 Venant <vepucela22@gmail.com> 1793955795 +0200	commit (merge): Updated website
+5b19aa55c10433dbd2262eb614f225b05cce12b9 b6db1ae024e7c95ae3d0d25658cd201ae0815815 Venant <vepucela22@gmail.com> 1793957979 +0200	commit: Updated website
+b6db1ae024e7c95ae3d0d25658cd201ae0815815 186730a8965e3d0034c39700513f7581f39ac9a3 Venant <vepucela22@gmail.com> 1793980598 +0200	commit: Replaced index.html
+186730a8965e3d0034c39700513f7581f39ac9a3 c7d6c51fe3a97aa091aa10a3c5be405be0b3d221 Venant <vepucela22@gmail.com> 1794387664 +0200	commit: Added app installation files and updated website
+c7d6c51fe3a97aa091aa10a3c5be405be0b3d221 2037dc7056db74b3c89fa7509da8ca96f98d195f Venant <vepucela22@gmail.com> 1794767595 +0200	commit: Updated website
+2037dc7056db74b3c89fa7509da8ca96f98d195f 1802dd8def8e5782e12f3712a40f28e583d4b1b9 Venant <vepucela22@gmail.com> 1794771222 +0200	commit: Added offline app installation support
+1802dd8def8e5782e12f3712a40f28e583d4b1b9 30082cc536c7722493a9ae634fad7b61aa89e331 Venant <vepucela22@gmail.com> 1794773142 +0200	commit: Replaced index.html
+30082cc536c7722493a9ae634fad7b61aa89e331 7af112eb2bb00655240588d512b3f6a06c52fd60 Venant <vepucela22@gmail.com> 1794981926 +0200	commit: Replaced website with new version
+7af112eb2bb00655240588d512b3f6a06c52fd60 fb8c5df7451d2498e34580d20a1306f48991589d Venant <vepucela22@gmail.com> 1795120043 +0200	commit: Updated website
+fb8c5df7451d2498e34580d20a1306f48991589d bcbf5be71dfabf03b0f1ca1c4b4dd6e075f8eafe Venant <vepucela22@gmail.com> 1795409224 +0200	commit: Replaced index.html
+bcbf5be71dfabf03b0f1ca1c4b4dd6e075f8eafe 90c9cba2177ba738c50e3b797f5ae902715b1045 Venant <vepucela22@gmail.com> 1795517818 +0200	commit: Updated app
+90c9cba2177ba738c50e3b797f5ae902715b1045 e646599325edd6f494d2775652837f92a6d6eb43 Venant <vepucela22@gmail.com> 1795708584 +0200	commit: Updated app
+e646599325edd6f494d2775652837f92a6d6eb43 11c29363052dcbe3f0f2ac3cd0c3dfdbb9ae8a29 Venant <vepucela22@gmail.com> 1795859579 +0200	commit: Updated app
+11c29363052dcbe3f0f2ac3cd0c3dfdbb9ae8a29 e0117064b6c75a1303cdcebe7c5fa1771e1f61a3 Venant <vepucela22@gmail.com> 1795862968 +0200	commit: Update TTC de la Salle Byumba eLearning
+e0117064b6c75a1303cdcebe7c5fa1771e1f61a3 cfd973521d698e0bebf3f1f950658d6a24d31c75 Venant <vepucela22@gmail.com> 1796206669 +0200	commit: Updated index page
+cfd973521d698e0bebf3f1f950658d6a24d31c75 522326c555a324178b9a9753c53057963fa56f48 Venant <vepucela22@gmail.com> 1796630840 +0200	commit: Updated app
+522326c555a324178b9a9753c53057963fa56f48 5407e6a12b7cfc8529cc6175e69be9d0a2c610b1 Venant <vepucela22@gmail.com> 1796653747 +0200	commit: Updated index page
+5407e6a12b7cfc8529cc6175e69be9d0a2c610b1 237597b208ec4b4175042d4c503578605c74236d Venant <vepucela22@gmail.com> 1796711242 +0200	commit: Updated index page
